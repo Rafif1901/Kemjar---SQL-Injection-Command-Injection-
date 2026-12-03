@@ -1,0 +1,646 @@
+[
+  {
+    "name": "Fadhilhijan Garel Agfata",
+    "username": "fadhilhijanga",
+    "email": "fadhilhijanga@gmail.com",
+    "password": "fadhilhijan123",
+    "role": "user"
+  },
+  {
+    "name": "CARLSSON KHOVIS",
+    "username": "carlssonkh",
+    "email": "carlssonkh@gmail.com",
+    "password": "carlsson123",
+    "role": "user"
+  },
+  {
+    "name": "Jonathan Christopher",
+    "username": "jonathanch",
+    "email": "jonathanch@gmail.com",
+    "password": "jonathan123",
+    "role": "user"
+  },
+  {
+    "name": "FERDYANO",
+    "username": "ferdyano",
+    "email": "ferdyano@gmail.com",
+    "password": "ferdyano123",
+    "role": "user"
+  },
+  {
+    "name": "DANISH PUTRA DEVANANDA",
+    "username": "danishpu",
+    "email": "danishpu@gmail.com",
+    "password": "danish123",
+    "role": "user"
+  },
+  {
+    "name": "Vincenzo Fabian Tisila",
+    "username": "vincenzofa",
+    "email": "vincenzofa@gmail.com",
+    "password": "vincenzo123",
+    "role": "user"
+  },
+  {
+    "name": "MUHAMMAD DHIYAULHAQ",
+    "username": "muhammaddh",
+    "email": "muhammaddh@gmail.com",
+    "password": "muhammad123",
+    "role": "user"
+  },
+  {
+    "name": "STEVEN",
+    "username": "steven",
+    "email": "steven@gmail.com",
+    "password": "steven123",
+    "role": "user"
+  },
+  {
+    "name": "FAHMI MILAN AMYAR",
+    "username": "fahmimi",
+    "email": "fahmimi@gmail.com",
+    "password": "fahmi123",
+    "role": "user"
+  },
+  {
+    "name": "JOSHUA RICHARDO RIANGKAMANG",
+    "username": "joshuari",
+    "email": "joshuari@gmail.com",
+    "password": "joshua123",
+    "role": "user"
+  },
+  {
+    "name": "Alwahib Raffi Raihan",
+    "username": "alwahibra",
+    "email": "alwahibra@gmail.com",
+    "password": "alwahib123",
+    "role": "user"
+  },
+  {
+    "name": "REINATHAN EZKHIEL KURNIAWAN",
+    "username": "reinathanez",
+    "email": "reinathanez@gmail.com",
+    "password": "reinathan123",
+    "role": "user"
+  },
+  {
+    "name": "NOVAN AGUNG WICAKSONO",
+    "username": "novanag",
+    "email": "novanag@gmail.com",
+    "password": "novan123",
+    "role": "user"
+  },
+  {
+    "name": "Otniel Kristian Sianturi",
+    "username": "otnielkr",
+    "email": "otnielkr@gmail.com",
+    "password": "otniel123",
+    "role": "user"
+  },
+  {
+    "name": "MUHAMMAD DAFFA RIZKI",
+    "username": "muhammadda",
+    "email": "muhammadda@gmail.com",
+    "password": "muhammad123",
+    "role": "user"
+  },
+  {
+    "name": "RADYA GARDIAN PRANOTO",
+    "username": "radyaga",
+    "email": "radyaga@gmail.com",
+    "password": "radya123",
+    "role": "user"
+  },
+  {
+    "name": "Zhafarel Alvarezqi Pradsandhanna K",
+    "username": "zhafarelal",
+    "email": "zhafarelal@gmail.com",
+    "password": "zhafarel123",
+    "role": "user"
+  },
+  {
+    "name": "AKBAR ANVASA FARABY",
+    "username": "akbaran",
+    "email": "akbaran@gmail.com",
+    "password": "akbar123",
+    "role": "user"
+  },
+  {
+    "name": "Haidar Rafif Radithya",
+    "username": "haidarra",
+    "email": "haidarra@gmail.com",
+    "password": "haidar123",
+    "role": "user"
+  },
+  {
+    "name": "JESAYA HAMONANGAN GAUDENSIUS MALAU",
+    "username": "jesayaha",
+    "email": "jesayaha@gmail.com",
+    "password": "jesagger",
+    "role": "user"
+  },
+  {
+    "name": "PERRY TJAHYA",
+    "username": "perrytj",
+    "email": "perrytj@gmail.com",
+    "password": "perry123",
+    "role": "user"
+  },
+  {
+    "name": "FAUZAN ARFA NOFIANTORO",
+    "username": "fauzanar",
+    "email": "fauzanar@gmail.com",
+    "password": "fauzan123",
+    "role": "user"
+  },
+  {
+    "name": "NAUFAL RAHMAN",
+    "username": "naufalra",
+    "email": "naufalra@gmail.com",
+    "password": "naufal123",
+    "role": "user"
+  },
+  {
+    "name": "Raihan Muhammad Nafis Al-Kautsar",
+    "username": "raihanmu",
+    "email": "raihanmu@gmail.com",
+    "password": "raihan123",
+    "role": "user"
+  },
+  {
+    "name": "Satrio Atalla Rahardjo",
+    "username": "satrioat",
+    "email": "satrioat@gmail.com",
+    "password": "satrio123",
+    "role": "user"
+  },
+  {
+    "name": "Dimar Ilham Tamara",
+    "username": "dimaril",
+    "email": "dimaril@gmail.com",
+    "password": "dimar123",
+    "role": "user"
+  },
+  {
+    "name": "CLEMENTHEO BENAYA RAYA",
+    "username": "clementheobe",
+    "email": "clementheobe@gmail.com",
+    "password": "clementheo123",
+    "role": "user"
+  },
+  {
+    "name": "Fernanda Raeka Yan Putra",
+    "username": "fernandara",
+    "email": "fernandara@gmail.com",
+    "password": "fernanda123",
+    "role": "user"
+  },
+  {
+    "name": "NABIL PUTRA NURFARIZ",
+    "username": "nabilpu",
+    "email": "nabilpu@gmail.com",
+    "password": "nabil123",
+    "role": "user"
+  },
+  {
+    "name": "Ahmad Malik Prasetyo",
+    "username": "ahmadma",
+    "email": "ahmadma@gmail.com",
+    "password": "ahmad123",
+    "role": "user"
+  },
+  {
+    "name": "RAJA AVICENNA AL-KINDI VIJASA",
+    "username": "rajaav",
+    "email": "rajaav@gmail.com",
+    "password": "raja123",
+    "role": "user"
+  },
+  {
+    "name": "DANISH AL FAYYADH SUNARTA",
+    "username": "danishal",
+    "email": "danishal@gmail.com",
+    "password": "danish123",
+    "role": "user"
+  },
+  {
+    "name": "MOHAMAD RIZKY ALAMSYAH",
+    "username": "mohamadri",
+    "email": "mohamadri@gmail.com",
+    "password": "mohamad123",
+    "role": "user"
+  },
+  {
+    "name": "Eugenia Huwaida Imtinan",
+    "username": "eugeniahu",
+    "email": "eugeniahu@gmail.com",
+    "password": "eugenia123",
+    "role": "user"
+  },
+  {
+    "name": "PUTRI AYU PEMBAYUN M",
+    "username": "putriay",
+    "email": "putriay@gmail.com",
+    "password": "putri123",
+    "role": "user"
+  },
+  {
+    "name": "Tomas Warren Wuisang",
+    "username": "tomaswa",
+    "email": "tomaswa@gmail.com",
+    "password": "tomas123",
+    "role": "user"
+  },
+  {
+    "name": "KHALISA ZAHRA MAULANA",
+    "username": "khalisaza",
+    "email": "khalisaza@gmail.com",
+    "password": "khalisa123",
+    "role": "user"
+  },
+  {
+    "name": "NIRMALA SARI ZAHIROH",
+    "username": "nirmalasa",
+    "email": "nirmalasa@gmail.com",
+    "password": "nirmala123",
+    "role": "user"
+  },
+  {
+    "name": "SUTAN RENDY RIZALDI",
+    "username": "sutanre",
+    "email": "sutanre@gmail.com",
+    "password": "sutan123",
+    "role": "user"
+  },
+  {
+    "name": "Syifa Naila Maulidya",
+    "username": "syifana",
+    "email": "syifana@gmail.com",
+    "password": "syifa123",
+    "role": "user"
+  },
+  {
+    "name": "IRGY RABBANI SAKTI",
+    "username": "irgyra",
+    "email": "irgyra@gmail.com",
+    "password": "irgy123",
+    "role": "user"
+  },
+  {
+    "name": "Gorga Friedrik Simatupang",
+    "username": "gorgafr",
+    "email": "gorgafr@gmail.com",
+    "password": "gorga123",
+    "role": "user"
+  },
+  {
+    "name": "Nadia Izzati",
+    "username": "nadiaiz",
+    "email": "nadiaiz@gmail.com",
+    "password": "nadia123",
+    "role": "user"
+  },
+  {
+    "name": "Kamila Salma Fathiyya",
+    "username": "kamilasa",
+    "email": "kamilasa@gmail.com",
+    "password": "kamila123",
+    "role": "user"
+  },
+  {
+    "name": "Qais Ismail",
+    "username": "qaisis",
+    "email": "qaisis@gmail.com",
+    "password": "qais123",
+    "role": "user"
+  },
+  {
+    "name": "Toriq Fathoni Dezi",
+    "username": "toriqfa",
+    "email": "toriqfa@gmail.com",
+    "password": "toriq123",
+    "role": "user"
+  },
+  {
+    "name": "Alicia",
+    "username": "alicia",
+    "email": "alicia@gmail.com",
+    "password": "alicia123",
+    "role": "user"
+  },
+  {
+    "name": "Vanesa Kayla Zahra",
+    "username": "vanesaka",
+    "email": "vanesaka@gmail.com",
+    "password": "vanesa123",
+    "role": "user"
+  },
+  {
+    "name": "GEDE RAMA PRADNYA WIDADGA",
+    "username": "gedera",
+    "email": "gedera@gmail.com",
+    "password": "gede123",
+    "role": "user"
+  },
+  {
+    "name": "Andhika Fadhlan Wijanarko",
+    "username": "andhikafa",
+    "email": "andhikafa@gmail.com",
+    "password": "andhika123",
+    "role": "user"
+  },
+  {
+    "name": "Diandra Pramesti Wicaksono",
+    "username": "diandrapr",
+    "email": "diandrapr@gmail.com",
+    "password": "diandra123",
+    "role": "user"
+  },
+  {
+    "name": "ADE ZASKIA AZZAHRA",
+    "username": "adeza",
+    "email": "adeza@gmail.com",
+    "password": "ade123",
+    "role": "user"
+  },
+  {
+    "name": "YUSRI SUKUR",
+    "username": "yusrisu",
+    "email": "yusrisu@gmail.com",
+    "password": "yusri123",
+    "role": "user"
+  },
+  {
+    "name": "ZULFAHMI FAJRI",
+    "username": "zulfahmifa",
+    "email": "zulfahmifa@gmail.com",
+    "password": "zulfahmi123",
+    "role": "user"
+  },
+  {
+    "name": "NOVATAMA EKA FITRIA",
+    "username": "novatamaek",
+    "email": "novatamaek@gmail.com",
+    "password": "novatama123",
+    "role": "user"
+  },
+  {
+    "name": "Marshal Aufa Diliyana",
+    "username": "marshalau",
+    "email": "marshalau@gmail.com",
+    "password": "marshal123",
+    "role": "user"
+  },
+  {
+    "name": "SALSABILA MAHARANI MUMTAZ",
+    "username": "salsabilama",
+    "email": "salsabilama@gmail.com",
+    "password": "salsabila123",
+    "role": "user"
+  },
+  {
+    "name": "Michael Christian",
+    "username": "michaelch",
+    "email": "michaelch@gmail.com",
+    "password": "michael123",
+    "role": "user"
+  },
+  {
+    "name": "REYHAN BATARA",
+    "username": "reyhanba",
+    "email": "reyhanba@gmail.com",
+    "password": "reyhan123",
+    "role": "user"
+  },
+  {
+    "name": "TUBAGUS DAFA IZZA FARIZ",
+    "username": "tubagusda",
+    "email": "tubagusda@gmail.com",
+    "password": "tubagus123",
+    "role": "user"
+  },
+  {
+    "name": "Sabbia Meilandri Putri Delarosya",
+    "username": "sabbiame",
+    "email": "sabbiame@gmail.com",
+    "password": "sabbia123",
+    "role": "user"
+  },
+  {
+    "name": "David Alexander",
+    "username": "davidal",
+    "email": "davidal@gmail.com",
+    "password": "david123",
+    "role": "user"
+  },
+  {
+    "name": "VALIANT JOSHUA",
+    "username": "valiantjo",
+    "email": "valiantjo@gmail.com",
+    "password": "valiant123",
+    "role": "user"
+  },
+  {
+    "name": "NICHOLAS EDMUND TANAKA",
+    "username": "nicholased",
+    "email": "nicholased@gmail.com",
+    "password": "nicholas123",
+    "role": "user"
+  },
+  {
+    "name": "Muhamad Rifqi Fadil Itsnain",
+    "username": "muhamadri",
+    "email": "muhamadri@gmail.com",
+    "password": "muhamad123",
+    "role": "user"
+  },
+  {
+    "name": "HAITSAM AHMAD FAKHRI",
+    "username": "haitsamah",
+    "email": "haitsamah@gmail.com",
+    "password": "haitsam123",
+    "role": "user"
+  },
+  {
+    "name": "MUHAMMAD RASYA SYAHPUTRA",
+    "username": "muhammadra1",
+    "email": "muhammadra1@gmail.com",
+    "password": "muhammad123",
+    "role": "user"
+  },
+  {
+    "name": "Ayesha Zelene Faeyza",
+    "username": "ayeshaze",
+    "email": "ayeshaze@gmail.com",
+    "password": "ayesha123",
+    "role": "user"
+  },
+  {
+    "name": "MUHAMMAD HASHIF JADE",
+    "username": "muhammadha",
+    "email": "muhammadha@gmail.com",
+    "password": "muhammad123",
+    "role": "user"
+  },
+  {
+    "name": "RANA AQILA KARIM",
+    "username": "ranaaq",
+    "email": "ranaaq@gmail.com",
+    "password": "rana123",
+    "role": "user"
+  },
+  {
+    "name": "ARKAAN PASYA SEPLITARA",
+    "username": "arkaanpa",
+    "email": "arkaanpa@gmail.com",
+    "password": "arkaan123",
+    "role": "user"
+  },
+  {
+    "name": "PASHA AHMAD SHIDQI PRATAMA",
+    "username": "pashaah",
+    "email": "pashaah@gmail.com",
+    "password": "pasha123",
+    "role": "user"
+  },
+  {
+    "name": "SYIFA AULIA AZHIM",
+    "username": "syifaau",
+    "email": "syifaau@gmail.com",
+    "password": "syifa123",
+    "role": "user"
+  },
+  {
+    "name": "SAFINA AMARANI",
+    "username": "safinaam",
+    "email": "safinaam@gmail.com",
+    "password": "safina123",
+    "role": "user"
+  },
+  {
+    "name": "Djukallita Tafiana Djoewarsa",
+    "username": "djukallitata",
+    "email": "djukallitata@gmail.com",
+    "password": "djukallita123",
+    "role": "user"
+  },
+  {
+    "name": "THALITA SALMA ARTANTI",
+    "username": "thalitasa",
+    "email": "thalitasa@gmail.com",
+    "password": "thalita123",
+    "role": "user"
+  },
+  {
+    "name": "ARYA WIBAWA ATMANEGARA",
+    "username": "aryawi",
+    "email": "aryawi@gmail.com",
+    "password": "arya123",
+    "role": "user"
+  },
+  {
+    "name": "ABYAN AMMAR ZAKI",
+    "username": "abyanam",
+    "email": "abyanam@gmail.com",
+    "password": "abyan123",
+    "role": "user"
+  },
+  {
+    "name": "Aridho Sectio Caesar",
+    "username": "aridhose",
+    "email": "aridhose@gmail.com",
+    "password": "aridho123",
+    "role": "user"
+  },
+  {
+    "name": "FAHREZA DWI CAHYO PURNOMO",
+    "username": "fahrezadw",
+    "email": "fahrezadw@gmail.com",
+    "password": "fahreza123",
+    "role": "user"
+  },
+  {
+    "name": "Sakabudi Muhammad",
+    "username": "sakabudimu",
+    "email": "sakabudimu@gmail.com",
+    "password": "sakabudi123",
+    "role": "user"
+  },
+  {
+    "name": "AIDAN ARDHAZIZI",
+    "username": "aidanar",
+    "email": "aidanar@gmail.com",
+    "password": "aidan123",
+    "role": "user"
+  },
+  {
+    "name": "Mohammad Ariq Haqi",
+    "username": "mohammadar",
+    "email": "mohammadar@gmail.com",
+    "password": "mohammad123",
+    "role": "user"
+  },
+  {
+    "name": "HAIKAL GHIFFARI INZAGHI",
+    "username": "haikalgi",
+    "email": "haikalgi@gmail.com",
+    "password": "haikal123",
+    "role": "admin"
+  },
+  {
+    "name": "MUHAMMAD ZAKI AL KHAIRI",
+    "username": "muhammadza",
+    "email": "muhammadza@gmail.com",
+    "password": "muhammad123",
+    "role": "user"
+  },
+  {
+    "name": "MUHAMMAD RAFIF BATUBARA",
+    "username": "muhammadra2",
+    "email": "muhammadra2@gmail.com",
+    "password": "muhammad123",
+    "role": "admin"
+  },
+  {
+    "name": "Abram Adrian Wilman Simanjuntak",
+    "username": "abramad",
+    "email": "abramad@gmail.com",
+    "password": "abram123",
+    "role": "user"
+  },
+  {
+    "name": "Putu Arkana Satriakusuma",
+    "username": "putuar",
+    "email": "putuar@gmail.com",
+    "password": "putu123",
+    "role": "user"
+  },
+  {
+    "name": "Soraya Azzizah Pahlevi",
+    "username": "sorayaaz",
+    "email": "sorayaaz@gmail.com",
+    "password": "soraya123",
+    "role": "user"
+  },
+  {
+    "name": "Kayla Joanna Irsy Kusumah",
+    "username": "kaylajo",
+    "email": "kaylajo@gmail.com",
+    "password": "kayla123",
+    "role": "user"
+  },
+  {
+    "name": "Zahir",
+    "username": "zahir",
+    "email": "zahir@gmail.com",
+    "password": "zahir123",
+    "role": "user"
+  },
+  {
+    "name": "Naziehan Labieb",
+    "username": "naziehanla",
+    "email": "naziehanla@gmail.com",
+    "password": "naziehan123",
+    "role": "user"
+  }
+]
