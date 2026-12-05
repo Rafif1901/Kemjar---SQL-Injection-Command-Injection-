@@ -5,17 +5,12 @@ export interface User {
   name: string;
   username: string;
   email?: string;
-  password?: string;
   role: "user" | "admin" | string;
 }
 
 export interface Session {
   token: string;
   user: User;
-  credentials?: {
-    username: string;
-    password: string;
-  };
 }
 
 export interface ApiOptions {
@@ -46,7 +41,9 @@ export async function api<T = Record<string, any>>(
 export function getSession(): Session | null {
   if (typeof window === "undefined") return null;
   try {
-    const raw = localStorage.getItem("session");
+    // Clean up any legacy localStorage session that might contain plaintext credentials
+    localStorage.removeItem("session");
+    const raw = sessionStorage.getItem("session");
     return raw ? (JSON.parse(raw) as Session) : null;
   } catch (e) {
     return null;
@@ -54,9 +51,13 @@ export function getSession(): Session | null {
 }
 
 export function setSession(s: Session): void {
-  localStorage.setItem("session", JSON.stringify(s));
+  if (typeof window === "undefined") return;
+  localStorage.removeItem("session");
+  sessionStorage.setItem("session", JSON.stringify({ token: s.token, user: s.user }));
 }
 
 export function clearSession(): void {
+  if (typeof window === "undefined") return;
   localStorage.removeItem("session");
+  sessionStorage.removeItem("session");
 }

@@ -1,14 +1,17 @@
 require("dotenv").config({ path: require("path").join(__dirname, "..", ".env") });
 const { Pool } = require("pg");
 
-const connectionString = (process.env.DATABASE_URL || "").replace(
+const rawConnectionString = process.env.DATABASE_URL || "";
+const connectionString = rawConnectionString.replace(
   /sslmode=require\b/,
   "sslmode=verify-full"
 );
 
+const disableSsl = /sslmode=disable\b/i.test(connectionString);
+
 const pool = new Pool({
   connectionString,
-  ssl: { rejectUnauthorized: false },
+  ssl: disableSsl ? false : { rejectUnauthorized: true },
   max: 3,
 });
 

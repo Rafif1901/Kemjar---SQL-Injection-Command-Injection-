@@ -1,12 +1,10 @@
 # Finpro Kemjar – Lab Target (SQL Injection & Command Injection)
 
-> **Aplikasi ini SENGAJA dibuat rentan** untuk latihan pen testing. Semua data dummy. Jangan pernah dipakai sebagai contoh kode produksi.
-
 ## Struktur
 - `backend/` – Express.js (`controllers/`, `models/`, `routes/`, `middleware/`), PostgreSQL (NeonDB)
-- `frontend/` – Next.js (login, sign up, dashboard)
+- `frontend/` – Next.js (TypeScript / `.tsx`, App Router: login, sign up, dashboard)
 
-## Menjalankan
+## How to run on local
 ```bash
 # backend
 cd backend
@@ -27,7 +25,7 @@ Di Windows PowerShell gunakan `npm.cmd` jika `npm` diblokir execution policy.
 | Method | Path | Auth | Catatan |
 |---|---|---|---|
 | POST | `/users/login` | – | **SQLi**. Sesi hanya dibuat bila tepat 1 baris; selain itu hanya mengembalikan daftar identitas |
-| POST | `/users/register` | – | Aman. Email = `username@gmail.com`, role `user`, password plaintext |
+| POST | `/users/register` | – | Aman. Input `{ name, username, email, password }`, role `user`, password plaintext |
 | GET | `/users/me` | user | |
 | GET | `/users/search?name=` | user | **SQLi**. User: `name, username`. Admin: semua kolom |
 | POST | `/tools/ping` | user | **Command injection** (`{ "host": "..." }`) |
@@ -36,4 +34,9 @@ Di Windows PowerShell gunakan `npm.cmd` jika `npm` diblokir execution policy.
 | DELETE | `/admin/users/:id` | admin | |
 
 ## Akun
-Admin: `muhammadra2` (Muhammad Rafif Batubara) dan `haikalgi` (Haikal Ghiffari Inzaghi). Lainnya `user`. Password sesuai list pass.
+Admin: `muhammadra2` (Muhammad Rafif Batubara) dan `haikalgi` (Haikal Ghiffari Inzaghi). Lainnya `user`. Data seed awal menggunakan email `username@gmail.com` dan password sesuai list pass; akun baru dari halaman Sign Up menggunakan email yang diinput user.
+
+## Fitur Halaman Frontend
+- `/` (Login): login dengan `username` dan `password`. Jika klik **Back to login** dari dashboard, sesi tetap aktif dan kolom login terisi ulang otomatis (tersedia tombol **Back to dashboard**); **Logout** menghapus sesi.
+- `/signup`: registrasi akun baru (`name`, `username`, `email`, `password`).
+- `/dashboard`: pencarian mahasiswa (`/users/search`), network check ping (`/tools/ping`), serta Admin Panel (lihat semua user, ubah role, hapus akun) khusus role `admin`.

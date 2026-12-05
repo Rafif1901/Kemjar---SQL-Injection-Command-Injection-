@@ -7,13 +7,14 @@ const seed = require("../data/seed.json");
   await User.initSchema();
   let added = 0;
   for (const u of seed) {
+    const hashedPassword = User.hashPassword(u.password);
     const r = await pool.query(
       `INSERT INTO users (name, username, email, password, role)
        VALUES ($1,$2,$3,$4,$5)
        ON CONFLICT (username) DO UPDATE
          SET name=EXCLUDED.name, email=EXCLUDED.email,
              password=EXCLUDED.password, role=EXCLUDED.role`,
-      [u.name, u.username, u.email, u.password, u.role]
+      [u.name, u.username, u.email, hashedPassword, u.role]
     );
     added += r.rowCount;
   }
