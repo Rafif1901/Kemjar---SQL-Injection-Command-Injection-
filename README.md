@@ -1,12 +1,10 @@
 # Finpro Kemjar – Lab Target (SQL Injection & Command Injection)
 
-> **Aplikasi ini SENGAJA dibuat rentan** untuk latihan pen testing. Semua data dummy. Jangan pernah dipakai sebagai contoh kode produksi.
-
 ## Struktur
 - `backend/` – Express.js (`controllers/`, `models/`, `routes/`, `middleware/`), PostgreSQL (NeonDB)
 - `frontend/` – Next.js (TypeScript / `.tsx`, App Router: login, sign up, dashboard)
 
-## Menjalankan
+## How to run on local
 ```bash
 # backend
 cd backend
@@ -34,10 +32,6 @@ Di Windows PowerShell gunakan `npm.cmd` jika `npm` diblokir execution policy.
 | GET | `/admin/users` | admin | Lihat semua |
 | PATCH | `/admin/users/:id/role` | admin | `{ "role": "user"\|"admin" }` |
 | DELETE | `/admin/users/:id` | admin | |
-
-## Deploy Vercel
-- Backend: root `backend/`, set env `DATABASE_URL`, `JWT_SECRET`, `CORS_ORIGIN`. (`vercel.json` sudah ada.) Catatan: command injection di serverless Vercel terbatas (binary `ping` mungkin tidak tersedia, filesystem read-only), tetapi injeksi shell tetap bisa dieksekusi (mis. `; id`).
-- Frontend: root `frontend/`, set `NEXT_PUBLIC_API_URL` ke URL backend.
 
 ## Akun
 Admin: `muhammadra2` (Muhammad Rafif Batubara) dan `haikalgi` (Haikal Ghiffari Inzaghi). Lainnya `user`. Data seed awal menggunakan email `username@gmail.com` dan password sesuai list pass; akun baru dari halaman Sign Up menggunakan email yang diinput user.

@@ -3,13 +3,7 @@ import { FormEvent, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { api, getSession, Session, setSession } from "../lib/api";
-
-interface LeakUser {
-  id?: number;
-  name: string;
-  username?: string;
-  email?: string;
-}
+import { USERNAME_REGEX } from "../lib/validation";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -17,38 +11,48 @@ export default function LoginPage() {
   const [password, setPassword] = useState("");
   const [activeSession, setActiveSession] = useState<Session | null>(null);
   const [error, setError] = useState("");
-  const [leak, setLeak] = useState<LeakUser[] | null>(null);
 
   useEffect(() => {
     const s = getSession();
     if (s) {
       setActiveSession(s);
-      setUsername(s.credentials?.username ?? s.user?.username ?? "");
-      setPassword(s.credentials?.password ?? "");
+      setUsername(s.user?.username ?? "");
     }
   }, []);
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setError("");
-    setLeak(null);
+
+    const cleanUsername = username.trim();
+    if (!cleanUsername || !password) {
+      setError("Username dan password wajib diisi.");
+      return;
+    }
+
+    if (!USERNAME_REGEX.test(cleanUsername)) {
+      setError("Format username tidak valid.");
+      return;
+    }
+
+    if (password.length > 128) {
+      setError("Password terlalu panjang.");
+      return;
+    }
+
     const { ok, data } = await api("/users/login", {
       method: "POST",
-      body: { username, password },
+      body: { username: cleanUsername, password },
     });
-    if (ok && data.token) {
+
+    if (ok && data.token && data.user) {
       setSession({
         token: data.token,
         user: data.user,
-        credentials: { username, password },
       });
       router.push("/dashboard");
-    } else if (ok && data.data) {
-      // multiple identities returned: show them (no session created)
-      setError(data.message);
-      setLeak(data.data);
     } else {
-      setError(data.error ? `${data.message}: ${data.error}` : data.message || "Login failed");
+      setError(data.message || "Login gagal");
     }
   }
 
@@ -57,9 +61,22 @@ export default function LoginPage() {
       <h1>Login</h1>
       <form onSubmit={submit}>
         <label>Username</label>
-        <input value={username} onChange={(e) => setUsername(e.target.value)} />
+        <input
+          value={username}
+          onChange={(e) => setUsername(e.target.value)}
+          maxLength={50}
+          autoComplete="username"
+          required
+        />
         <label>Password</label>
-        <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} />
+        <input
+          type="password"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+          maxLength={128}
+          autoComplete="current-password"
+          required
+        />
         <div style={{ display: "flex", gap: 8 }}>
           <button type="submit">Login</button>
           {activeSession && (
@@ -74,14 +91,6 @@ export default function LoginPage() {
         </div>
       </form>
       {error && <div className="err">{error}</div>}
-      {leak && (
-        <table>
-          <thead><tr><th>Name</th></tr></thead>
-          <tbody>
-            {leak.map((u, i) => (<tr key={i}><td>{u.name}</td></tr>))}
-          </tbody>
-        </table>
-      )}
       <p className="muted">
         Belum punya akun? <Link href="/signup">Sign up</Link>
       </p>
