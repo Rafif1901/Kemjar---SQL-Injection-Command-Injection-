@@ -35,9 +35,5 @@ Di Windows PowerShell gunakan `npm.cmd` jika `npm` diblokir execution policy.
 | PATCH | `/admin/users/:id/role` | admin | `{ "role": "user"\|"admin" }` |
 | DELETE | `/admin/users/:id` | admin | |
 
-## Deploy Vercel
-- Backend: root `backend/`, set env `DATABASE_URL`, `JWT_SECRET`, `CORS_ORIGIN`. (`vercel.json` sudah ada.) Catatan: command injection di serverless Vercel terbatas (binary `ping` mungkin tidak tersedia, filesystem read-only), tetapi injeksi shell tetap bisa dieksekusi (mis. `; id`).
-- Frontend: root `frontend/`, set `NEXT_PUBLIC_API_URL` ke URL backend.
-
 ## Akun
 Admin: `muhammadra2` (Muhammad Rafif Batubara) dan `haikalgi` (Haikal Ghiffari Inzaghi). Lainnya `user`. Password sesuai list pass.
